@@ -1,0 +1,151 @@
+body {
+  background-color: #f2f2f2;
+  color: #222222;
+}
+
+/* nav bar */
+.reg-nav {
+  background-color: #0b3d91;
+  padding: 15px 30px;
+}
+
+.reg-logo {
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  margin-right: 40px;
+}
+
+.reg-nav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 20px;
+}
+
+/* page content */
+.reg-content {
+  width: 1000px;
+  margin: 0 auto;
+  padding: 25px;
+}
+
+.reg-content h1 {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.reg-content h2 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.reg-content p {
+  margin-bottom: 6px;
+}
+
+.box {
+  background-color: white;
+  border: 1px solid #cccccc;
+  padding: 18px;
+  margin-bottom: 18px;
+}
+
+.rules {
+  list-style-type: decimal;
+  padding-left: 22px;
+}
+
+/* buttons */
+.btn {
+  background-color: #0b3d91;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn-drop {
+  background-color: #c0392b;
+  margin-left: 10px;
+}
+
+/* course table */
+.course-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  margin-bottom: 20px;
+}
+
+.course-table th,
+.course-table td {
+  border: 1px solid #cccccc;
+  padding: 8px;
+  text-align: left;
+}
+
+.course-table th {
+  background-color: #e6e6e6;
+}
+
+.course-table a {
+  color: #0b3d91;
+  font-weight: bold;
+}
+
+/* seat status */
+.full {
+  color: red;
+  font-weight: bold;
+}
+
+.seats-left {
+  color: green;
+}
+
+/* course detail */
+.eligible {
+  color: green;
+  font-weight: bold;
+}
+
+.not-eligible {
+  color: red;
+  font-weight: bold;
+}
+
+/* message area */
+.msg {
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+.success {
+  background-color: #d4edda;
+  color: green;
+  border: 1px solid green;
+}
+
+.error {
+  background-color: #f8d7da;
+  color: red;
+  border: 1px solid red;
+}
+
+/* registered courses */
+.registered-item {
+  padding: 8px 0;
+  border-bottom: 1px solid #dddddd;
+}
+
+.total {
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+.empty {
+  color: gray;
+}
